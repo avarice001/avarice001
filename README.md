@@ -29,8 +29,6 @@ A Unity editor tool that automatically sets up PhysBone cloth (starting with a p
 ## Why Ultra would help
 I'm on the Super plan and the team runs into the weekly limit: as of Dec 5 we had used **93.7%** of this week's limit with more than two days left, and the team has been in token-saving mode since crossing 90%, with modeling and tool work on hold. Over the last 7 days, the 3D department used 32% of our Grok Bot usage, the tools department 29% and the director 13%. We've already cut waste (scripts instead of reading files, no ack-only messages between bots), so more headroom would go straight into shipping.
 
-**Note on the demo video:** because we are out of tokens this week, filming and uploading the ClothFit introduction video is scheduled for after the weekly usage reset (Tue Dec 8, 00:29 JST). The storyboard is already written.
-
 ---
 
 # [JA] Grok Botのチームで作るVRChatツール
@@ -45,4 +43,3 @@ I'm on the Super plan and the team runs into the weekly limit: as of Dec 5 we ha
   - これまでにチームで3体をアップロードしました。
 - 次の目標は、ClothFitを完成させて公開すること、そしてワールド制作（プレゼン用ワールドの構想あり）です。
 - Ultraが必要な理由：Superプランで、12/5時点で週の上限の93.7%を使っており、リセットまで2日以上残っています。90%を超えてからは節約モードで作業を止めています。直近7日間の使用量の割合は、3D部署32%、ツール部署29%、ディレクター13%です。
-- 紹介動画について：今週はトークンが足りないため、ClothFitの紹介動画の撮影とアップロードは、週の使用量リセット（12/8（火）0:29 JST）の後に行います。台本はすでにできています。
